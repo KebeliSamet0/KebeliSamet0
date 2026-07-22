@@ -1,23 +1,16 @@
-### Hi, I'm Abdüssamet 👋
+### Abdüssamet Kebeli
 
-I build developer tools for the AI-agent era.
+I build developer tools and small products. Lately, memory infrastructure for AI coding agents.
 
-🧠 **[Borje](https://borje.app)** — local-first markdown memory for AI CLI agents
-(Claude Code, Codex, Copilot). Your project's context — decisions, active work,
-constraints — persisted as human-readable markdown on your own disk. *(closed beta)*
+**[Borje](https://borje.app)** is local-first markdown memory for AI CLI agents
+(Claude Code, Codex, Copilot). Your project's decisions, active work, and
+constraints, kept as plain markdown on your own disk. *(closed beta)*
 
-🐾 **[clawd](https://github.com/KebeliSamet0/clawd)** — pixel-art Claude mascot
-desktop pet for Windows. Roams your screen, lives in the system tray. *(⭐ 7)*
+**[clawd](https://github.com/KebeliSamet0/clawd)** is a pixel-art Claude mascot
+desktop pet for Windows. Lives in the system tray, roams your screen. *(⭐ 7)*
 
-🪐 **[ExoLab](https://github.com/KebeliSamet0/ExoLab)** — exoplanet habitability
-analysis: FastAPI + an XGBoost model trained on NASA TESS data.
+**[ExoLab](https://github.com/KebeliSamet0/ExoLab)** does exoplanet habitability
+analysis with FastAPI and an XGBoost model trained on NASA TESS data.
 
-- 🔭 Currently shipping Borje's closed beta
-- 🛠️ TypeScript · Python · Astro · game dev (Unity) · local-first tooling
-- 🌐 [borje.app](https://borje.app)
-- 📫 borjeapp@gmail.com
-
-<!--
-Optional stats card — uncomment once you're happy with the numbers:
-![stats](https://github-readme-stats.vercel.app/api?username=KebeliSamet0&show_icons=true&theme=dark)
--->
+TypeScript · Python · Astro · Unity · local-first tooling
+[borje.app](https://borje.app) · borjeapp@gmail.com
